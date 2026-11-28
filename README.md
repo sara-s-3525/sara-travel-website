@@ -2,6 +2,10 @@
 
 A responsive travel agency website built with HTML, CSS, and JavaScript.
 
+## 🌍 Project Preview
+
+![Sara Travel Website](sara-travel-preview.png)
+
 ## 🌍 About the Project
 
 Sara Travel is a fictional travel agency website created as a front-end practice project.
